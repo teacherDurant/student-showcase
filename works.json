@@ -229,5 +229,38 @@
       "運動會"
     ],
     "summary": "由資訊老師分享的 YouTube 影片《龍安國小115運動會》。"
+  },
+  {
+    "id": "15",
+    "title": "抽獎機",
+    "author": "江竑賦",
+    "className": "未填",
+    "type": "scratch",
+    "category": "遊戲",
+    "url": "https://scratch.mit.edu/projects/1390548866/",
+    "tags": [
+      "Scratch",
+      "遊戲",
+      "抽獎機"
+    ],
+    "summary": "由江竑賦製作的 Scratch 遊戲作品《抽獎機》。"
+  },
+  {
+    "id": "16",
+    "title": "115小桃子減少碳足跡",
+    "author": "江竑賦",
+    "className": "未填",
+    "type": "scratch",
+    "category": "遊戲",
+    "url": "https://scratch.mit.edu/projects/1393017798/",
+    "tags": [
+      "Scratch",
+      "遊戲",
+      "115",
+      "小桃子",
+      "減少碳足跡",
+      "碳足跡"
+    ],
+    "summary": "由江竑賦製作的 Scratch 遊戲作品《115小桃子減少碳足跡》。"
   }
 ]
