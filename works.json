@@ -263,28 +263,5 @@
     ],
     "summary": "由江竑賦製作的 Scratch 遊戲作品《115小桃子減少碳足跡》。"
     }
-    {
-    id: 'scratch-carbon-1393017809',
-    title: '115小桃子減少碳足跡（徐言昕）',
-    tag: 'Scratch · 碳足跡',
-    desc: '創作者：徐言昕｜Scratch 互動小遊戲，體驗減碳行動與環保挑戰。',
-    href: 'https://scratch.mit.edu/projects/1393017809/',
-    external: true
-  },
-  {
-    id: 'scratch-carbon-1393014364',
-    title: '115小桃子減少碳足跡（黃品睿）',
-    tag: 'Scratch · 碳足跡',
-    desc: '創作者：黃品睿｜Scratch 互動小遊戲，一起認識與減少日常碳足跡。',
-    href: 'https://scratch.mit.edu/projects/1393014364/',
-    external: true
-  },
-  {
-    id: 'scratch-maze-1387227827',
-    title: '自製迷宮挑戰（徐言昕）',
-    tag: 'Scratch · 迷宮挑戰',
-    desc: '創作者：徐言昕｜Scratch 自製迷宮關卡，考驗路線規劃與操作反應。',
-    href: 'https://scratch.mit.edu/projects/1387227827/',
-    external: true
   }
 ]
